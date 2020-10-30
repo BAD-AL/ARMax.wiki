@@ -1,5 +1,5 @@
 # Function List
-* DLLVersion (#DLLVersion)
+* DLLVersion 
 * InitMaxSave
 * FreeMaxSave
 * LoadSave
